@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Marci Metzger | Homes • Pahrump Realtor</title>
+  <meta name="description" content="Marci Metzger — Pahrump Realtor. Buy, sell, and relocate with confidence. Local expertise, strong marketing, and fast communication." />
+
+  <!-- ✅ Icon back -->
+  <link rel="icon" type="image/webp" href="images/icon1.webp">
+  <link rel="apple-touch-icon" href="images/icon1.webp">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Marci Metzger</span>
+      </a>
+
+      <!-- ✅ Only change: aria-controls added -->
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="navMenu" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#listings">Listings</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact" class="btn btn-ghost">Contact</a>
+        <a href="tel:+10000000000" class="btn btn-primary" aria-label="Call now">Call Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+
+        <!-- LEFT -->
+        <div class="hero-left">
+
+          <img class="hero-logo" src="./images/merciLogo.webp" alt="Marci Metzger Homes" loading="eager" decoding="async" />
+
+          <div class="pill">
+            <span>🏡 Pahrump • Nevada</span>
+            <span>•</span>
+            <span>Real Estate</span>
+          </div>
+
+          <h1>Pahrump Realtor you can trust.</h1>
+
+          <p class="lead">
+            Helping buyers, sellers, and families relocate with confidence.
+            Clear guidance, fast communication, and strong local market knowledge.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="tel:+10000000000">Call Now</a>
+            <a class="btn btn-ghost" href="#contact">Request a Showing</a>
+          </div>
+
+          <div class="hero-stats" aria-label="Quick stats">
+            <div class="stat">
+              <strong>Local</strong>
+              <span>Pahrump expertise</span>
+            </div>
+            <div class="stat">
+              <strong>Responsive</strong>
+              <span>Fast follow-up</span>
+            </div>
+            <div class="stat">
+              <strong>Marketing</strong>
+              <span>Pro listing photos</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="hero-media">
+          <img src="images/gallery1.webp" alt="Featured property in Pahrump Nevada" loading="lazy" />
+          <div class="hero-card">
+            <h3>Ready to move?</h3>
+            <p>Tell me your budget + timeline — I’ll send the best options.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section alt" id="about">
+      <div class="container section-grid">
+        <div class="content">
+          <div class="section-head">
+            <h2>About Marci</h2>
+            <p>
+              I help clients buy and sell homes in Pahrump with a smooth process and honest advice.
+              From pricing to paperwork, I keep everything clear and stress-free.
+            </p>
+          </div>
+
+          <ul class="checklist">
+            <li>Buyer guidance from search to closing</li>
+            <li>Seller pricing strategy + marketing plan</li>
+            <li>Relocation support and neighborhood insights</li>
+            <li>Strong negotiation and clear communication</li>
+          </ul>
+
+          <a class="btn btn-primary" href="#contact">Get in touch</a>
+        </div>
+
+        <div class="about-photo" aria-label="Marci photo">
+          <img src="images/hero1.jpg" alt="Marci Metzger - Realtor" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- SEARCH LISTINGS (Screenshot Layout) -->
+    <section class="listing-search-hero" id="search">
+      <div class="listing-search-bg" aria-hidden="true"></div>
+
+      <div class="listing-search-inner">
+        <h2 class="listing-search-headline">FIND YOUR DREAM HOME</h2>
+
+        <div class="listing-search-box">
+          <h3 class="listing-search-title">Search Listings</h3>
+
+          <form class="listing-search-form" id="listingSearchForm">
+            <!-- Row 1 -->
+            <div class="ls-row ls-row-3">
+              <label class="ls-field">
+                <span>Location</span>
+                <select name="location">
+                  <option value="">Any</option>
+                  <option>Pahrump</option>
+                  <option>Las Vegas</option>
+                  <option>Henderson</option>
+                </select>
+              </label>
+
+              <label class="ls-field">
+                <span>Type</span>
+                <select name="type">
+                  <option value="">Any</option>
+                  <option>Residential</option>
+                  <option>Commercial</option>
+                  <option>Land</option>
+                  <option>Condo</option>
+                </select>
+              </label>
+
+              <label class="ls-field">
+                <span>Sort By</span>
+                <select name="sort">
+                  <option value="">Recommended</option>
+                  <option value="newest">Newest</option>
+                  <option value="price_low">Price: Low to High</option>
+                  <option value="price_high">Price: High to Low</option>
+                </select>
+              </label>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="ls-row ls-row-5">
+              <label class="ls-field">
+                <span>Bedrooms</span>
+                <select name="beds">
+                  <option value="">Any Number</option>
+                  <option value="1">1+</option>
+                  <option value="2">2+</option>
+                  <option value="3">3+</option>
+                  <option value="4">4+</option>
+                  <option value="5">5+</option>
+                </select>
+              </label>
+
+              <label class="ls-field">
+                <span>Baths</span>
+                <select name="baths">
+                  <option value="">Any Number</option>
+                  <option value="1">1+</option>
+                  <option value="2">2+</option>
+                  <option value="3">3+</option>
+                </select>
+              </label>
+
+              <label class="ls-field">
+                <span>Min Price</span>
+                <input type="text" name="min_price" placeholder="" />
+              </label>
+
+              <label class="ls-field">
+                <span>Max Price</span>
+                <input type="text" name="max_price" placeholder="" />
+              </label>
+
+              <button class="ls-btn" type="submit">SEARCH NOW</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2>Services</h2>
+          <p>
+            Whether you’re buying your first home, upgrading, or selling — I’ll guide you step-by-step.
+          </p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <img class="service-photo" src="images/servicePhoto1.webp" alt="Service: Buy a Home" loading="lazy" decoding="async">
+            <div class="icon" aria-hidden="true">🏠</div>
+            <h3>Buy a Home</h3>
+            <p>Find the right home, compare options, negotiate, and close smoothly.</p>
+          </article>
+
+          <article class="card">
+            <img class="service-photo" src="images/servicePhoto3.webp" alt="Service: Sell a Home" loading="lazy" decoding="async">
+            <div class="icon" aria-hidden="true">📣</div>
+            <h3>Sell a Home</h3>
+            <p>Pricing strategy, marketing, showings, and offers handled professionally.</p>
+          </article>
+
+          <article class="card">
+            <img class="service-photo" src="images/servicePhoto2.webp" alt="Service: Relocation" loading="lazy" decoding="async">
+            <div class="icon" aria-hidden="true">🧭</div>
+            <h3>Relocation</h3>
+            <p>Moving to Pahrump? I’ll help you choose the best area for your lifestyle.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Listings / Featured -->
+    <section class="section alt" id="listings">
+      <div class="container section-grid">
+        <div class="gallery" aria-label="Featured listings">
+          <div class="gallery-item"><img src="images/servicePhoto1.webp" alt="Featured listing 1" loading="lazy"></div>
+          <div class="gallery-item"><img src="images/servicePhoto2.webp" alt="Featured listing 2" loading="lazy"></div>
+          <div class="gallery-item"><img src="images/servicePhoto3.webp" alt="Featured listing 3" loading="lazy"></div>
+          <div class="gallery-item"><img src="images/gallery5.webp" alt="Featured listing 4" loading="lazy"></div>
+        </div>
+
+        <div class="content">
+          <div class="section-head">
+            <h2>Featured Homes</h2>
+            <p>
+              Want updated listings in your price range? Send me your budget, preferred bedrooms,
+              and timeline — I’ll reply with great matches.
+            </p>
+          </div>
+          <a class="btn btn-primary" href="#contact">Request listings</a>
+          <a class="btn btn-ghost" href="#gallery">See more photos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <h2>Gallery</h2>
+          <p>Some recent properties and beautiful views around Pahrump.</p>
+        </div>
+
+        <div class="gallery" aria-label="Property gallery" id="galleryGrid">
+          <a class="gallery-item" href="images/gallery1.webp"><img src="images/gallery1.webp" alt="Gallery photo 1" loading="lazy"></a>
+          <a class="gallery-item" href="images/gallery2.webp"><img src="images/gallery2.webp" alt="Gallery photo 2" loading="lazy"></a>
+          <a class="gallery-item" href="images/gallery3.webp"><img src="images/gallery3.webp" alt="Gallery photo 3" loading="lazy"></a>
+          <a class="gallery-item" href="images/gallery4.webp"><img src="images/gallery4.webp" alt="Gallery photo 4" loading="lazy"></a>
+          <a class="gallery-item" href="images/gallery5.webp"><img src="images/gallery5.webp" alt="Gallery photo 5" loading="lazy"></a>
+          <a class="gallery-item" href="images/gallery6.webp"><img src="images/gallery6.webp" alt="Gallery photo 6" loading="lazy"></a>
+          <a class="gallery-item" href="images/gallery7.webp"><img src="images/gallery7.webp" alt="Gallery photo 7" loading="lazy"></a>
+          <a class="gallery-item" href="images/gallery8.webp"><img src="images/gallery8.webp" alt="Gallery photo 8" loading="lazy"></a>
+        </div>
+
+        <!-- ✅ Modal Preview (NO ARROWS) -->
+        <div class="modal" id="modal" aria-hidden="true">
+          <div class="modal-backdrop" id="modalBackdrop"></div>
+
+          <div class="modal-card" role="dialog" aria-modal="true" aria-label="Image preview">
+            <button class="modal-close" id="modalClose" type="button" aria-label="Close preview">✕</button>
+            <img id="modalImg" alt="Preview" />
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Logos / Affiliations -->
+    <section class="affiliations" aria-label="Affiliations and memberships">
+      <div class="container">
+        <div class="affiliations-row">
+          <img src="images/icon3.webp" alt="The Ridge Realty Group" loading="lazy" decoding="async">
+          <img src="images/icon2.webp" alt="Equal Housing Opportunity" loading="lazy" decoding="async">
+          <img src="images/icon1.webp" alt="Realtor" loading="lazy" decoding="async">
+          <img src="images/icon4.webp" alt="Pahrump Valley Chamber of Commerce" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section alt" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <div class="section-head">
+            <h2>Contact</h2>
+            <p>
+              Send a message and I’ll get back to you as soon as possible.
+              You can also call directly for faster help.
+            </p>
+          </div>
+
+          <div class="contact-list">
+            <div><strong>Phone:</strong> <a href="tel:+10000000000">+1 000 000 0000</a></div>
+            <div><strong>Email:</strong> <a href="mailto:hello@example.com">hello@example.com</a></div>
+            <div><strong>Office:</strong> The Ridge Realty Group</div>
+            <div><strong>Location:</strong> Pahrump, Nevada</div>
+
+            <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap;">
+              <a class="btn btn-primary" href="tel:+10000000000">Call Now</a>
+              <a class="btn btn-ghost" href="#top">Back to Top</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="form" id="contactForm">
+          <label>
+            <span>Full Name</span>
+            <input type="text" name="name" required placeholder="Your name" />
+          </label>
+
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required placeholder="you@email.com" />
+          </label>
+
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" required placeholder="Tell me what you need (budget, beds, timeline)…"></textarea>
+          </label>
+
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <p class="form-note" id="formNote" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>© <span id="year"></span> Marci Metzger. All rights reserved.</div>
+      <div class="powered">Powered by Wamilda Solutions</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
